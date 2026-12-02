@@ -15,7 +15,7 @@ class MainActivity : Activity() {
         fun label(text: String) = TextView(this).apply { this.text = text; textSize = 15f; setTextColor(0xFFFFFFFF.toInt()); setPadding(0, 18, 0, 8) }
         root.addView(label("ISPO Schedule"))
         root.addView(label("Учебная группа"))
-        val group = EditText(this).apply { setText(prefs.getString("group", "26290911/3111")); setTextColor(-1); setHintTextColor(0xFF888888.toInt()); hint = "Например, 26290911/3111"; singleLine = true }
+        val group = EditText(this).apply { setText(prefs.getString("group", "26290911/3111")); setTextColor(-1); setHintTextColor(0xFF888888.toInt()); hint = "Например, 26290911/3111"; setSingleLine(true) }
         root.addView(group)
         root.addView(label("Подгруппа"))
         val sub = Spinner(this)
